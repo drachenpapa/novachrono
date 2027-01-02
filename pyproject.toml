@@ -16,7 +16,7 @@ keywords = [
     "times-gate",
 ]
 dependencies = [
-    "pillow==13.0.0",
+    "pillow==13.1.0",
     "python-dotenv==1.2.5",
     "typer==0.35.0",
     "tzdata==2026.6",
